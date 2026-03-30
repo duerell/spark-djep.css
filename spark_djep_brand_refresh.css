@@ -1,0 +1,610 @@
+/* Spark Entertainment Group brand refresh for DJEP
+   Designed as an override layer to sit after the default DJEP stylesheet.
+   Focus: premium, minimal, editorial, and client-friendly UI.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap');
+
+:root {
+  --spark-bg: #f7f7f5;
+  --spark-surface: #ffffff;
+  --spark-surface-alt: #f1f1ee;
+  --spark-text: #121212;
+  --spark-text-soft: #4f4f4f;
+  --spark-border: #d8d8d2;
+  --spark-border-strong: #202020;
+  --spark-accent: #1900ff;
+  --spark-accent-hover: #1200c7;
+  --spark-success: #eff6ef;
+  --spark-success-text: #1d4f2a;
+  --spark-warning: #fff8ea;
+  --spark-warning-text: #7a5311;
+  --spark-danger: #fff0f0;
+  --spark-danger-text: #7a1f1f;
+  --spark-radius: 14px;
+  --spark-radius-sm: 10px;
+  --spark-shadow: 0 10px 28px rgba(0,0,0,0.06);
+  --spark-shadow-soft: 0 3px 10px rgba(0,0,0,0.04);
+}
+
+html {
+  background: var(--spark-bg);
+}
+
+body.djep-body {
+  background: var(--spark-bg) !important;
+  color: var(--spark-text) !important;
+  font-family: 'Inter', Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+body.djep-body a,
+a {
+  color: var(--spark-text);
+  transition: color 0.2s ease, opacity 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+body.djep-body a:hover,
+a:hover {
+  color: var(--spark-accent);
+}
+
+#djep-header {
+  background: transparent !important;
+  padding-top: 12px;
+}
+
+#djep-content,
+#djep-guestrequestcontent {
+  max-width: 980px !important;
+  width: auto !important;
+  padding: 0 18px 30px !important;
+}
+
+#wrapper,
+#djep-wrapper {
+  margin: 18px auto !important;
+}
+
+/* Typography */
+h1.djep-h1,
+h2.djep-h2,
+.djep-titlebar,
+.djep-titlebarsmall,
+.djep-titlebarsmaller {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  letter-spacing: 0.02em;
+}
+
+h1.djep-h1 {
+  color: var(--spark-text) !important;
+  font-size: 40px;
+  font-weight: 600;
+  margin: 10px 0 16px;
+}
+
+h2.djep-h2 {
+  background: #111111 !important;
+  color: #ffffff !important;
+  border: 1px solid #111111 !important;
+  border-radius: var(--spark-radius) !important;
+  box-shadow: var(--spark-shadow-soft);
+  padding: 14px 20px !important;
+  font-size: 30px !important;
+  line-height: 1.2;
+  filter: none !important;
+}
+
+h3.djep-h3 {
+  color: var(--spark-text) !important;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+p,
+p.djep-p-standard,
+legend,
+.djep-innerboxtext,
+.djep-playlistboxtext,
+.djep-specialdescriptiontext {
+  color: var(--spark-text-soft);
+}
+
+/* Navigation */
+#djep-navbar {
+  width: 100%;
+  max-width: 980px;
+  height: auto;
+  margin: 0 auto 18px;
+}
+
+#djep-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  left: 0;
+  margin: 0;
+  padding: 0;
+}
+
+#djep-navigation li {
+  float: none;
+  width: calc(25% - 8px);
+  min-width: 180px;
+}
+
+#djep-navigation li a {
+  background: var(--spark-surface) !important;
+  color: var(--spark-text) !important;
+  border: 1px solid var(--spark-border) !important;
+  border-radius: 999px !important;
+  box-shadow: none !important;
+  font-family: 'Inter', Arial, sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 16px 18px !important;
+  margin-right: 0 !important;
+}
+
+#djep-navigation li a span {
+  color: inherit !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+  font-weight: inherit !important;
+  padding-top: 0 !important;
+}
+
+#djep-navigation li:hover a,
+#djep-navigation li:nth-child(1):hover a,
+#djep-navigation li:nth-child(2):hover a,
+#djep-navigation li:nth-child(3):hover a,
+#djep-navigation li:nth-child(4):hover a,
+#djep-navigation li:nth-child(5):hover a,
+#djep-navigation li:nth-child(6):hover a,
+#djep-navigation li:nth-child(7):hover a,
+#djep-navigation li:nth-child(8):hover a {
+  background: #111111 !important;
+  color: #ffffff !important;
+  border-color: #111111 !important;
+  transform: none !important;
+}
+
+/* Section bars */
+.djep-titlebar,
+.djep-titlebarsmall,
+.djep-titlebarsmaller {
+  background: #111111 !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: var(--spark-radius) var(--spark-radius) 0 0 !important;
+  box-shadow: none !important;
+  font-size: 22px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em;
+  margin: 0 !important;
+  padding: 14px 18px !important;
+  filter: none !important;
+}
+
+.djep-titlebarsmaller {
+  width: auto !important;
+}
+
+.djep-titlebarsmallalert,
+.djep-titlebarnotices {
+  background: var(--spark-warning) !important;
+  color: var(--spark-warning-text) !important;
+  border: 1px solid #ead8b0 !important;
+  border-radius: var(--spark-radius-sm) !important;
+}
+
+.djep-titlebarconfirm,
+.djep-titlebarmusicconfirm {
+  background: var(--spark-success) !important;
+  color: var(--spark-success-text) !important;
+  border: 1px solid #cfe3d1 !important;
+  border-radius: var(--spark-radius-sm) !important;
+  filter: none !important;
+}
+
+.djep-titlebarlockout {
+  background: #111111 !important;
+  color: #ffffff !important;
+  border: 1px solid #111111 !important;
+  border-radius: var(--spark-radius-sm) !important;
+}
+
+/* Card system */
+.djep-eventlistbox,
+.djep-upcomingmeetingsbox,
+.djep-latestemailsbox,
+.djep-contactdetailsbox,
+.djep-logindetailsbox,
+.djep-contactformbox,
+.djep-ourcontactinfobox,
+.djep-emailhistorybox,
+.djep-planneraccessbox,
+.djep-managemusicbox,
+.djep-planningformsbox,
+.djep-timelinebox,
+.djep-othertoolsbox,
+.djep-eventdatetimesbox,
+.djep-servicedetailsbox,
+.djep-eventdescriptionbox,
+.djep-venueinfobox,
+.djep-staffingbox,
+.djep-paymentsfinancesbox,
+.djep-feedetailsbox,
+.djep-paymenthistorybox,
+.djep-totalfeebox,
+.djep-otherfilesbox,
+.djep-documentsbox,
+.djep-relatedfilesbox,
+.djep-requestchangesbox,
+.djep-viewrequestboxes,
+.djep-guestrequestdescription,
+.djep-guestrequesthowitworksbox,
+.djep-guestrequestsettingsbox,
+.djep-emailmessagebox,
+.djep-makepaymentbox,
+.djep-viewdocumentbox,
+.djep-requestchangesformbox,
+.djep-planningformseditbox,
+.djep-weddingnamesbox,
+.djep-submitformsbox,
+.djep-evaluationbox,
+.djep-printdocumentbox,
+.djep-planningformsviewbox,
+.djep-viewtimelinebox,
+.djep-edittimelinebox,
+.djep-viewweddingnamesbox,
+.djep-editweddingnamesbox,
+#djep-countdownclock {
+  background: var(--spark-surface) !important;
+  border: 1px solid var(--spark-border) !important;
+  border-radius: var(--spark-radius) !important;
+  box-shadow: var(--spark-shadow-soft);
+  color: var(--spark-text) !important;
+  overflow: hidden;
+}
+
+.djep-welcometextbox,
+.djep-selectyourmusicbox {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Tables */
+.djep-table-headers,
+.djep-databasetableheader,
+.djep-sectiontitle,
+.djep-requestlimittitle,
+.djep-databaseheader {
+  background: #f3f3ef !important;
+  color: var(--spark-text) !important;
+}
+
+.djep-odd {
+  background-color: #fafaf8 !important;
+}
+
+.djep-even {
+  background-color: #ffffff !important;
+}
+
+.djep-tablehover,
+.djep-musicresultrow:hover,
+.djep-musicresultrowmobile:hover,
+.djep-timelinetable tr:hover {
+  background-color: #f2f2ff !important;
+}
+
+/* Inputs */
+input.djep-input,
+select.djep-select,
+textarea.djep-textarea,
+input.djep-widgetaction,
+textarea.djep-textarea,
+.djep-musicsearchform,
+.djep-songgenresdropdown,
+.djep-songideasdropdown,
+select.djep-printbox,
+.djep-printbox,
+textarea#djep-timelineheadline {
+  background: #ffffff !important;
+  border: 1px solid var(--spark-border) !important;
+  border-radius: 12px !important;
+  color: var(--spark-text) !important;
+  box-shadow: none !important;
+  font-family: 'Inter', Arial, sans-serif !important;
+}
+
+input.djep-input:focus,
+select.djep-select:focus,
+textarea.djep-textarea:focus,
+input.djep-widgetaction:focus,
+.djep-musicsearchform:focus,
+.djep-songgenresdropdown:focus,
+.djep-songideasdropdown:focus,
+textarea#djep-timelineheadline:focus {
+  outline: none;
+  border-color: var(--spark-accent) !important;
+  box-shadow: 0 0 0 3px rgba(25,0,255,0.10) !important;
+}
+
+.djep-form label {
+  color: var(--spark-text) !important;
+  font-size: 15px;
+  font-weight: 600;
+  margin-left: 0;
+  padding: 0 0 8px;
+  display: inline-block;
+}
+
+/* Buttons */
+.djep-planeventbutton,
+.djep-eventdetailsbutton,
+.djep-readviewbutton,
+.djep-actionbutton,
+.djep-searchbutton,
+.djep-guestsubmitrequests,
+.djep-submit input,
+td > a[href='contact.asp'] {
+  background: #111111 !important;
+  color: #ffffff !important;
+  border: 1px solid #111111 !important;
+  border-radius: 999px !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  font-family: 'Inter', Arial, sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 10px 18px !important;
+  filter: none !important;
+}
+
+.djep-paymentbutton,
+.djep-guestsubmit,
+input[type='submit'],
+input[type='button'],
+button {
+  background: var(--spark-accent) !important;
+  color: #ffffff !important;
+  border: 1px solid var(--spark-accent) !important;
+  border-radius: 999px !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  font-family: 'Inter', Arial, sans-serif !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  filter: none !important;
+}
+
+.djep-paymentbutton:hover,
+.djep-guestsubmit:hover,
+input[type='submit']:hover,
+input[type='button']:hover,
+button:hover {
+  background: var(--spark-accent-hover) !important;
+  border-color: var(--spark-accent-hover) !important;
+}
+
+.djep-planeventbutton:hover,
+.djep-eventdetailsbutton:hover,
+.djep-readviewbutton:hover,
+.djep-actionbutton:hover,
+.djep-searchbutton:hover,
+.djep-guestsubmitrequests:hover,
+.djep-submit input:hover,
+td > a[href='contact.asp']:hover {
+  background: #2a2a2a !important;
+  border-color: #2a2a2a !important;
+}
+
+.djep-logoutbutton,
+.djep-guestlogout,
+.djep-clipboardbutton,
+.djep-songideabutton,
+.djep-specialsongbutton,
+.djep-toplistbuttons,
+.djep-toplistbuttons2,
+.djep-toplistbuttons3,
+.djep-toplistbuttons4,
+.djep-toplistbuttons5,
+.djepm-toplistbuttons,
+.djep-timelineitems,
+.djep-music_selections_navigation-li a,
+.djep-music_selections_navigation-active a {
+  background: #ffffff !important;
+  color: var(--spark-text) !important;
+  border: 1px solid var(--spark-border) !important;
+  border-radius: 999px !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+.djep-logoutbutton:hover,
+.djep-guestlogout:hover,
+.djep-clipboardbutton:hover,
+.djep-songideabutton:hover,
+.djep-specialsongbutton:hover,
+.djep-toplistbuttons:hover,
+.djep-toplistbuttons2:hover,
+.djep-toplistbuttons3:hover,
+.djep-toplistbuttons4:hover,
+.djep-toplistbuttons5:hover,
+.djepm-toplistbuttons:hover,
+.djep-timelineitems:hover,
+.djep-music_selections_navigation-li a:hover,
+.djep-music_selections_navigation-active a:hover {
+  background: #f5f5f5 !important;
+  color: var(--spark-text) !important;
+}
+
+.djep-music_selections_navigation,
+.djep-requestonlytitle,
+.djep-requestlimitbox {
+  background: transparent !important;
+  border: none !important;
+}
+
+.djep-music_selections_navigation li a,
+.djep-music_selections_navigation-active a {
+  width: auto;
+  min-width: 110px;
+  padding: 8px 14px;
+}
+
+/* Payment emphasis */
+.djep-totalfeerow,
+.djep-totalfeerow span {
+  background: #f2f2ff !important;
+  color: #1c1c7a !important;
+}
+
+.djep-totaldepositrow {
+  background: #f5f0ff !important;
+  color: #3f238a !important;
+}
+
+.djep-balanceduerow {
+  background: var(--spark-warning) !important;
+  color: var(--spark-warning-text) !important;
+}
+
+.djep-balancepaidrow {
+  background: var(--spark-success) !important;
+  color: var(--spark-success-text) !important;
+}
+
+.djep-songrequesttotals,
+.djep-specialdescription,
+.djep-songideaerror {
+  background: #fafaf8 !important;
+  border: 1px solid var(--spark-border) !important;
+  border-radius: var(--spark-radius-sm) !important;
+  color: var(--spark-text) !important;
+  text-shadow: none !important;
+}
+
+/* Playlist panels: simplify colors */
+.djep-playlistbox,
+.djep-playlistboxmustplay,
+.djep-playlistboxplayifposs,
+.djep-playlistboxdedications,
+.djep-playlistboxonlyrequest,
+.djep-playlistboxdonotplay,
+.djep-playlistboxcustomtype1,
+.djep-playlistboxcustomtype2,
+.djep-playlistboxcustomtype3,
+.djep-playlistboxcustomtype4,
+.djep-playlistboxcustomtype5,
+.djep-specialsongcontent,
+.djep-special_song_content_div {
+  background: #ffffff !important;
+  border: 1px solid var(--spark-border) !important;
+}
+
+.djep-playlistboxmustplaytitle,
+.djep-playlistboxplayifposstitle,
+.djep-playlistboxdedicationstitle,
+.djep-playlistboxonlyrequesttitle,
+.djep-playlistboxdonotplaytitle,
+.djep-playlistboxcustomtype1title,
+.djep-playlistboxcustomtype2title,
+.djep-playlistboxcustomtype3title,
+.djep-playlistboxcustomtype4title,
+.djep-playlistboxcustomtype5title,
+.djep-special_song_header {
+  background: #111111 !important;
+  color: #ffffff !important;
+  border: 1px solid #111111 !important;
+  filter: none !important;
+}
+
+/* Accordion */
+.djep-accordionButton,
+.djep-databasebox,
+.djep-service-desc-div,
+.djep-playlistboxguests {
+  background: #ffffff !important;
+  border: 1px solid var(--spark-border) !important;
+  border-radius: var(--spark-radius-sm) !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+
+.djep-playlistboxguests {
+  border-style: solid !important;
+}
+
+/* Mobile */
+.djepm-dropdownstyle,
+.djepm-timelinemobileheader {
+  background: #111111 !important;
+  color: #ffffff !important;
+}
+
+.djepm-timelinemobilepanel,
+.djepm-content {
+  background: transparent !important;
+  border-color: var(--spark-border) !important;
+}
+
+/* Utility polish */
+fieldset {
+  border: 1px solid var(--spark-border) !important;
+  border-radius: var(--spark-radius-sm);
+}
+
+.calendar {
+  box-shadow: var(--spark-shadow-soft) !important;
+}
+
+.calendar > .month {
+  background: #111111 !important;
+  color: #ffffff !important;
+  text-shadow: none !important;
+}
+
+.djep-esigned {
+  border-radius: 999px !important;
+  box-shadow: none !important;
+}
+
+@media (max-width: 860px) {
+  #djep-navigation li {
+    width: calc(50% - 5px);
+    min-width: 0;
+  }
+
+  h1.djep-h1 {
+    font-size: 32px;
+  }
+
+  h2.djep-h2,
+  .djep-titlebar,
+  .djep-titlebarsmall,
+  .djep-titlebarsmaller {
+    font-size: 24px !important;
+  }
+}
+
+@media (max-width: 560px) {
+  #djep-navigation li {
+    width: 100%;
+  }
+
+  #djep-content,
+  #djep-guestrequestcontent {
+    padding: 0 12px 24px !important;
+  }
+}
